@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Network Packet Analyser banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#0e4d64"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2">
+    <path d="M760 70 L900 150 L1040 70"/><path d="M760 250 L900 170 L1040 250"/>
+    <path d="M900 150 L900 170"/><path d="M700 160 L760 70"/><path d="M700 160 L760 250"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="700" cy="160" r="10"/><circle cx="760" cy="70" r="8"/>
+    <circle cx="760" cy="250" r="8"/><circle cx="900" cy="160" r="12" fill="#f59e0b"/>
+    <circle cx="1040" cy="70" r="8"/><circle cx="1040" cy="250" r="8"/>
+  </g>
+  <text x="64" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Network Packet Analyser</text>
+  <text x="64" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#bae6fd">C++17 frame decoding, flow tracking and heuristic detection</text>
+  <text x="64" y="226" font-family="Consolas, monospace" font-size="19" fill="#7dd3fc">Ethernet · IPv4/IPv6 · TCP · UDP · ICMP · DNS · HTTP · TLS SNI</text>
+  <text x="64" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#e0f2fe">by Aryan Gupta — synthetic captures, no live traffic</text>
+</svg>

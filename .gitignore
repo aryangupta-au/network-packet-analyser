@@ -1,0 +1,10 @@
+build/
+*.o
+*.obj
+packet-analyser
+npa-tests
+test-runner
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+build-cmake/
